@@ -16,6 +16,7 @@ Mindset is a clone of Headspace - an application that provides an approachable, 
    * Goals Tracker
    * View past/completed sessions
    * View total meditation time
+   * 'Journey' tab which shows timeline of previous meditations
 ### 6. My Packs (CRUD)
    * Customize 'My Packs'
    * Add and remove specific meditations
