@@ -5,8 +5,18 @@ Mindset is a clone of Headspace - an application that provides an approachable, 
    * Users can sign up, sign in, and log out
    * Users can login and browse functionality with a 'Demo Login'
    * Users will be barred from certain features if not logged in
-### 3. 
-### 4.
-### 5.
-### 6. 
+### 3. Landing Page
+   * Article Ticker
+   * Page Animations
+   * Free 'Today's Meditation'
+### 4. Discover Page
+   * Shows meditations by category
+### 5. User Page
+   * View User stats
+   * Goals Tracker
+   * View past/completed sessions
+   * View total meditation time
+### 6. My Packs (CRUD)
+   * Customize 'My Packs'
+   * Add and remove specific meditations
 ### 7. Production ReadMe
