@@ -20,6 +20,7 @@ Mindset is a clone of Headspace - an application that provides an approachable, 
 ### 6. My Packs (CRUD)
    * Customize 'My Packs'
    * Add and remove specific meditations
+   * Include Singles & Minis
 ### 7. Production ReadMe
 ### 8. Sleep Section *--Bonus--*
 ### 9. 'Move' Section *--Bonus--*
