@@ -27,6 +27,7 @@
 | meditation_title | string    | not null, indexed              |
 | user_id          | integer   | not null, indexed, foreign key |
 | completed        | boolean   | not null                       |
+| url              | string    | not null, unique, indexed      |
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
 
