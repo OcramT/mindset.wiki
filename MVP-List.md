@@ -11,6 +11,7 @@ Mindset is a clone of Headspace - an application that provides an approachable, 
    * Free 'Today's Meditation'
 ### 4. Discover Page
    * Shows meditations by category
+   * Set meditation duration
 ### 5. User Page
    * View User stats
    * Goals Tracker (badges for number of meditations done)
