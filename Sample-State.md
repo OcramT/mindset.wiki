@@ -30,12 +30,14 @@
         id: 2,
         title: "Managing Anxiety",
         duration: "15",
+        completed: true/false,
         user: 1,
         meditationUrl: "https://my.headspace.com/play/13"       
       },
       7: {
         title: "Coping With Cravings",
         duration: "20",
+        completed: true/false,
         user: 2,
         meditationUrl: "https://my.headspace.com/packs/706"  
       }
