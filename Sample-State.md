@@ -1,41 +1,48 @@
+### Sorry, Rich. I have no clue what I'm doing here...
 ```{
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: "ocramT",
+        email: "mtorre@gmail.com"
       },
+      1: {
+        id: 2,
+        username: "aweil",
+        email: "thegr8weil@earthlink.net"
+      },
+    },
+    articles: {
+      5: {
+        id: 5,
+        title: "How to Be More Empathetic",
+        articleUrl: "https://www.mindset.com/articles/how-to-be-more-empathetic"       
+      },
+      10: {
+        id: 10,
+        title: "Why Do I Wake up Tired?",
+        articleUrl: "https://www.headspace.com/sleep/why-do-i-wake-up-tired"
+      }
+    },
+    meditations: {
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        title: "Managing Anxiety",
+        duration: "15",
+        user: 1,
+        meditationUrl: "https://my.headspace.com/play/13"       
       },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+      7: {
+        title: "Coping With Cravings",
+        duration: "20",
+        user: 2,
+        meditationUrl: "https://my.headspace.com/packs/706"  
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
-    },
-  },
-  ui: {
-    loading: true/false,
-    modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect login information."],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }```
