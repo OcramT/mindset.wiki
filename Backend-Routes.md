@@ -1,21 +1,21 @@
 ## HTML
-* GET / Static Pages Controller, #root
+*  GET / Static Pages Controller, #root
 
 ## API Endpoints
 
-### users
-* GET /api/users
-* POST /api/users
+## users
+*  GET /api/users
+*  POST /api/users
 
-### session
-* POST /api/session
-* DELETE /api/session
+## session
+*  POST /api/session
+*  DELETE /api/session
 
-### articles
-* GET /api/articles
-* GET /api/articles/:id
+## articles
+*  GET /api/articles
+*  GET /api/articles/:id
 
-### meditations
-* GET /api/meditations
-* GET /api/meditations/id
+## meditations
+*  GET /api/meditations
+*  GET /api/meditations/id
 
