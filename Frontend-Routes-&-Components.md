@@ -1,18 +1,18 @@
 * / 
   * Splash Page
 * /login
-> Session Form
+  * Session Form
 * /register
-> Session Form
+  * Session Form
 * /articles
-> Articles Index
+  * Articles Index
 * /articles/articleId
-> Article Show
+  * Article Show
 * /user/id/discover
-> Discover Index
+  * Discover Index
 * /user/id/discover/meditationId
-> Discover Show
+  * Discover Show
 * /meditations
-> Meditation Index
+  * Meditation Index
 * /meditations/meditationId
-> Meditation Show
+  * Meditation Show
