@@ -1,5 +1,5 @@
 * /
- * Splash Page
+**Splash Page
 * /login
 > Session Form
 * /register
