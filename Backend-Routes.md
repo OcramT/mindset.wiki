@@ -16,11 +16,13 @@
 *  GET  /api/articles/:id - returns a single article
 
 ## Meditations
-*  GET  /api/meditations - returns all meditations/meditation packs
-*  GET  /api/meditations/:id - returns a single meditation/pack
+*  GET  /api/meditations - returns all meditations
+*  GET  /api/meditations/:id - returns a single meditation
 
-## Discover
-*  GET  /api/user/discover/ - returns all meditation packs in user's 'Discover' page
-*  GET  /api/user/discover/:id - retrieves a meditation from user's 'Discover' page
-*  POST  /api/user/discover/:id - adds a meditation pack to user's 'Discover' page
-*  DELETE  /api/user/discover/:id  - removes a pack from a user's 'Discover' page
+## User Pack
+*  POST  /api/user/packs/:id - adds a meditation pack to user's dashboard
+*  DELETE  /api/user/packs/:id - removes a meditation pack from user's dashboard
+
+## Packs
+*  GET  /api/packs/ - 'Discover' page, returns all meditation packs for a user
+*  GET  /api/packs/:id - meditation pack info (Show) page
