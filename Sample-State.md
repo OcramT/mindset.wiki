@@ -5,12 +5,14 @@
       1: {
         id: 1,
         username: "ocramT",
-        email: "mtorre@gmail.com"
+        email: "mtorre@gmail.com",
+        myPackIds: [1, 4, 6, 7]
       },
-      1: {
+      2: {
         id: 2,
         username: "aweil",
-        email: "thegr8weil@earthlink.net"
+        email: "thegr8weil@earthlink.net",
+        myPackIds: [10, 13, 16, 20, 5]
       },
     },
     articles: {
@@ -42,6 +44,13 @@
         meditationUrl: "https://my.headspace.com/packs/706"  
       }
     },
+    Packs: {
+      1: {
+        meditationIds: [2, 4, 1, 5, 6]
+      },
+      2: {
+        meditationIds: [8, 3, 12, 3, 7, 10, 9]
+      },
   },
   errors: {
     login: ["Incorrect login information."],
