@@ -19,12 +19,10 @@
       5: {
         id: 5,
         title: "How to Be More Empathetic",
-        articleUrl: "https://www.mindset.com/articles/how-to-be-more-empathetic"       
       },
       10: {
         id: 10,
         title: "Why Do I Wake up Tired?",
-        articleUrl: "https://www.headspace.com/sleep/why-do-i-wake-up-tired"
       }
     },
     meditations: {
@@ -32,23 +30,27 @@
         id: 2,
         title: "Managing Anxiety",
         duration: "15",
+        category: "Happiness",
         completed: true/false,
         userId: 1,
-        meditationUrl: "https://my.headspace.com/play/13"       
       },
       7: {
         title: "Coping With Cravings",
         duration: "20",
+        category: "Health",
         completed: true/false,
         userId: 2,
-        meditationUrl: "https://my.headspace.com/packs/706"  
       }
     },
-    Packs: {
+    packs: {
       1: {
+        title: "Anxiety Pack",
+        category: "Happiness",
         meditationIds: [2, 4, 1, 5, 6]
       },
       2: {
+        title: "Basics 3",
+        category: "Foundations",
         meditationIds: [8, 3, 12, 3, 7, 10, 9]
       },
   },
