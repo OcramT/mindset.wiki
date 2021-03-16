@@ -4,8 +4,8 @@
 ## API Endpoints
 
 ## Users
-*  GET  /api/users/:id - returns user page
-*  POST  /api/users  - sign up 
+*  GET  /api/user/:id - returns user page
+*  POST  /api/user  - sign up 
 
 ## Session
 *  POST  /api/session - log user in
