@@ -2,19 +2,13 @@
   * Splash Page
 * /login
   * Session Form
-* /register
+* /signup
   * Session Form
-* /articles
-  * Articles Index
-* /articles/articleId
-  * Article Show
-* /user/id
+* /home
   * User Dashboard
-* /user/id/discover
-  * Discover Index
-* /user/id/discover/meditationId
-  * Discover Show
-* /meditations
-  * Meditation Index
-* /meditations/meditationId
-  * Meditation Show
+* /discover
+  * Discover Page
+* /packs/:packId
+  * Pack Index
+* /meditations/:meditationId
+  * Meditation Show / Player page
