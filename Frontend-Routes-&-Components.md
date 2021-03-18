@@ -7,8 +7,8 @@
 * /home
   * User Dashboard
 * /discover
-  * Discover Page
+  * Discover Page / Packs Index
 * /packs/:packId
-  * Pack Index
+  * Pack Show Page
 * /meditations/:meditationId
   * Meditation Show / Player page
