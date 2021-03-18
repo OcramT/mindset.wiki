@@ -6,11 +6,13 @@
         id: 1,
         username: "ocramT",
         email: "mtorre@gmail.com",
+        completed_meditations: [1, 4 , 6, 2]
       },
       2: {
         id: 2,
         username: "aweil",
         email: "thegr8weil@earthlink.net",
+        completed_meditations: [2, 19 , 3, 51]
       },
     },
     meditations: {
@@ -38,6 +40,15 @@
         title: "Basics 3",
         category: "Foundations",
         meditationIds: [8, 3, 12, 3, 7, 10, 9]
+      },
+    myPacks: {
+      1: {
+        title: "My Confidence Pack 1",
+        userId: 2
+      },
+      2: {
+        title: "Marco's Meditations on Fear",
+        meditationIds: 1
       },
   },
   errors: {
