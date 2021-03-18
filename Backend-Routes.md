@@ -19,9 +19,9 @@
 *  DELETE  /api/users/packs/:id - removes a meditation pack from user's dashboard
 
 ## my_packs
-*  POST  /api/users/packs/meditations/:id - adds a meditation pack to user's dashboard
-*  PATCH  /api/users/packs/:id - 
-*  DELETE  /api/users/packs/:id - removes a meditation pack from user's dashboard
+*  POST  /api/users/packs/:id - creates a custom 'MyPack' for a user
+*  PATCH  /api/users/packs/:id/meditations/:id - updates by adding a meditation to custom user 'MyPack'
+*  DELETE  /api/users/packs/:id/meditations/:id - removes a meditation from custom user 'myPack'
 
 ## packs
 *  GET  /api/packs/ - 'Discover' page, returns all meditation packs for a user
