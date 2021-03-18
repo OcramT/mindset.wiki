@@ -1,6 +1,6 @@
 # Mindset Database Schema
 
-### Users
+### users
 | Column           | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          | 
@@ -15,54 +15,53 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### Articles
-| Column           | Data Type | Details                        |
-|------------------|-----------|--------------------------------|
-| id               | integer   | not null, primary key          |
-| article_title    | string    | not null, unique               |
-| created_at       | datetime  | not null                       |
-| updated_at       | datetime  | not null                       |
-
-* article_title, unique: true
-* article_url, unique: true
-
-### Meditations
+### meditations
 | Column           | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
 | meditation_title | string    | not null, unique               |
+| meditation_url   | string    | not null, unique               |
 | duration         | integer   | not null                       |
-| completed        | boolean   | not null                       |
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
 
 * meditation_title, unique: true
 * meditation_url, unique: true
 
-### Packs 
+### packs 
 | Column           | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
-| category         | string    | not null                       |
+| pack_name        | string    | not null, unique               |
+| category         | string    | not null, unique               |
 
-### Meditation Packs
+### meditation_packs
 | Column           | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
 | pack_id          | integer   | not null, indexed, foreign key |
 | meditation_id    | integer   | not null, indexed, foreign key |
 
-* joins table
 * index on pack_id, refers to packs
 * index on meditation_id, refers to meditations
 
-### User Packs
+### user_packs
 | Column           | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
 | user_id          | integer   | not null, indexed, foreign key |
 | pack_id          | integer   | not null, indexed, foreign key |
 
-* joins table
 * index on user_id, refers to users
 * index on pack_id, refers to packs
+
+### completed_meditations
+| Column           | Data Type | Details                        |
+|------------------|-----------|--------------------------------|
+| id               | integer   | not null, primary key          |
+| user_id          | integer   | not null, indexed, foreign key |
+| meditation_id    | integer   | not null, indexed, foreign key |
+| completed        | boolean   | not null                       |
+
+* index on user_id, refers to users
+* index on meditation_id, refers to meditations
