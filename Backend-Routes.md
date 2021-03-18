@@ -11,11 +11,16 @@
 *  DELETE  /api/session - log user out
 
 ## meditations
-*  GET  /api/meditations - returns all meditations
-*  GET  /api/meditations/:id - returns a single meditation
+*  GET  /api/meditations/:id - returns a single meditation for 'meditation player'
 
-## users packs
+## users_packs
+*  GET  /api/users/packs - user packs index
 *  POST  /api/users/packs/:id - adds a meditation pack to user's dashboard
+*  DELETE  /api/users/packs/:id - removes a meditation pack from user's dashboard
+
+## my_packs
+*  POST  /api/users/packs/meditations/:id - adds a meditation pack to user's dashboard
+*  PATCH  /api/users/packs/:id - 
 *  DELETE  /api/users/packs/:id - removes a meditation pack from user's dashboard
 
 ## packs
