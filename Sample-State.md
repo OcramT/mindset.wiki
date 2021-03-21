@@ -16,18 +16,17 @@
       },
     },
     meditations: {
-      2: {
-        id: 2,
+      1: {
+        id: 17,
         title: "Managing Anxiety",
         duration: "15",
         category: "Happiness",
-        completed: true/false,
       },
-      7: {
+      2: {
+        id: 6
         title: "Coping With Cravings",
         duration: "20",
         category: "Health",
-        completed: true/false,
       }
     },
     packs: {
