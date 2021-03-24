@@ -9,12 +9,12 @@ Mindset is a clone of Headspace - an application that provides an approachable, 
    * Ticker
    * Page Animations
    * Randomly generated 'Today's Meditation'
-   * MyPacks display section
 ### 4. User Dashboard & Discover Page
    * Ability to filter meditations by category
    * Set meditation duration
    * View past/completed sessions
    * View total meditation time
+   * MyPacks display section
 ### 5. Meditation UI
    * Graphics/Animations
    * Timer
