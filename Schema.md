@@ -19,8 +19,9 @@
 | Column           | Data Type | Details                        |
 |------------------|-----------|--------------------------------|
 | id               | integer   | not null, primary key          |
-| meditation_title | string    | not null, unique               |
-| meditation_url   | string    | not null, unique               |
+| title            | string    | not null, unique               |
+| category         | string    |                                |
+| url              | string    | not null, unique               |
 | duration         | integer   | not null                       |
 | created_at       | datetime  | not null                       |
 | updated_at       | datetime  | not null                       |
